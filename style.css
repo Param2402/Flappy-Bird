@@ -1,0 +1,95 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    font-family: 'Press Start 2P', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #87CEEB 0%, #98FB98 100%);
+    overflow: hidden;
+    color: #333;
+}
+
+#auth-container, #game-container, #leaderboard {
+    text-align: center;
+    background: rgba(57, 157, 228, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+#game-canvas {
+    border: 2px solid #333;
+    background: linear-gradient(to bottom, #87CEEB, #FFFACD); 
+    border-radius: 10px;
+}
+
+#score {
+    font-size: 24px;
+    margin: 10px;
+    color: #333;
+}
+
+#leaderboard ul {
+    list-style: none;
+    padding: 0;
+}
+
+#leaderboard li {
+    padding: 5px;
+    border-bottom: 1px solid #ccc;
+    font-weight: bold;
+}
+
+#auth-container h2 {
+    color: #333;
+}
+
+#game-container {
+    position: relative;
+}
+
+#start-btn, #logout-btn, #leaderboard-btn {
+    position: absolute;
+    bottom: 20px;
+}
+
+#start-btn {
+    left: 10px;
+}
+
+#logout-btn {
+    right: 10px;
+}
+
+#leaderboard-btn {
+    left: 50%;
+    transform: translateX(-50%);
+}
